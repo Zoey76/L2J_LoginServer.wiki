@@ -29,8 +29,11 @@ The current implementation will change in two directions:
 
 ### 1.4 Definitions
 MUST is a mandatory specification.
+
 SHOULD is a highly recommended specification.
+
 COULD is a recommended specification (optional).
+
 
 ### 1.5 Overview
 
