@@ -2,13 +2,17 @@
 ***
 ### L2J Login Server 2
 
-**Zoey76 - 2015**
+**Zoey76 - Feb 26, 2015**
 
 [1 Introduction](#intro)
 
 [2 The Login Serverv2](#version2)
 
 [3 Functional Requirements](#requirements)
+
+Version       | Author        | Date          | Description
+------------- | ------------- | ------------- | -------------
+0.1 | [@Zoey76](https://github.com/Zoey76) | Feb 26, 2015 | Initial SRS draft
 
 
 ## <a name="intro">#</a> 1 Introduction
