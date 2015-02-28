@@ -6,7 +6,7 @@
 
 [1 Introduction](#intro)
 
-[2 The Login Serverv2](#version2)
+[2 The Login Server v2](#version2)
 
 [3 Functional Requirements](#requirements)
 
