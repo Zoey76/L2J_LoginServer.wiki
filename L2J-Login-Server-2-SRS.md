@@ -13,6 +13,7 @@
 Version       | Author        | Date          | Description
 ------------- | ------------- | ------------- | -------------
 0.1 | [@Zoey76](https://github.com/Zoey76) | Feb 26, 2015 | Initial SRS draft
+0.2 | [@Zoey76](https://github.com/Zoey76) | Mar 1, 2015  | Added source refactor phase
 
 
 ## <a name="intro">#</a> 1 Introduction
@@ -40,6 +41,10 @@ COULD is a recommended specification (optional).
 ***
 
 ## <a name="version2">#</a> 2 The Login Server v2
+
+### 2.0 Pre Phase
+* Refactor the source code.
+* Remove useless dependencies.
 
 ### 2.1 First Phase
 * Research pattern to handle multiple protocols.
