@@ -43,18 +43,18 @@ COULD is a recommended specification (optional).
 ## <a name="version2">#</a> 2 The Login Server v2
 
 ### 2.0 Pre Phase
-* Refactor the source code.
-* Remove useless dependencies.
+* Refactor the source code. [**[Done]**](https://github.com/Zoey76/L2J_LoginServer/wiki/Changesets#l2j-login-server-rework)
+* Remove useless dependencies. [**[Done]**](https://github.com/Zoey76/L2J_LoginServer/wiki/Changesets#l2j-login-server-rework)
 
 ### 2.1 First Phase
-* Research pattern to handle multiple protocols.
-* Design the structure for the most interesting patterns.
-* Design unit tests for this patterns.
-* Implement unit tests.
-* Implement the patterns.
-* Perform testing.
-* Compare performance test results.
-* Choose and fully implement the best pattern.
+* Research pattern to handle multiple protocols. **[Done]**
+* Design the structure for the most interesting patterns. **[Done]**
+* Design unit tests for this patterns. **[Done]**
+* Implement unit tests. **[Done]**
+* Implement the patterns. **[Done]**
+* Perform testing. **[Done]**
+* Compare performance test results. **[Not required]**
+* Choose and fully implement the best pattern. [**[Done]**](https://github.com/Zoey76/L2J_LoginServer/wiki/Changesets#multi-protocol-support-implementation)
 * Test final implementation.
 
 ### 2.2 Second Phase
