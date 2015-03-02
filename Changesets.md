@@ -1,7 +1,7 @@
-## Changesets
+# Changesets
 
-### **Mar 1, 2015**
-[Multi-protocol support implementation](https://github.com/Zoey76/L2J_LoginServer/commit/379e27313faa9421b9f99b18d9f1db5a9c49ea00)
+## **Mar 1, 2015**
+### [Multi-protocol support implementation](https://github.com/Zoey76/L2J_LoginServer/commit/379e27313faa9421b9f99b18d9f1db5a9c49ea00)
 
 Added Protocol.properties to keep allowed protocols unhardcoded.
 
@@ -13,7 +13,7 @@ It's possible to allow selected Game Server versions.
 
 ***
 
-[L2J Login Server rework](https://github.com/Zoey76/L2J_LoginServer/commit/e6821a4e1dd325f36651565645a1f51633878670)
+### [L2J Login Server rework](https://github.com/Zoey76/L2J_LoginServer/commit/e6821a4e1dd325f36651565645a1f51633878670)
 
 This changeset is about removing Javolution dependence from Login Server.
 
